@@ -7,7 +7,7 @@ export default function CV() {
   return (
     <Page title="CV">
       {cv.map(({ heading, entries }) => (
-        <Section key={heading} heading={heading}>
+        <Section key={heading} heading={heading} spacing="space-y-2.5">
           {entries.map((entry) => (
             <Entry key={entry.title} {...entry} />
           ))}

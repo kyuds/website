@@ -32,7 +32,8 @@ export function Taper() {
   );
 }
 
-export function Section({ heading, children }) {
+// Rows sit 20px apart; pass a `space-y-*` class as `spacing` to add to that.
+export function Section({ heading, spacing, children }) {
   return (
     <section className="mb-10">
       <Taper />
@@ -40,7 +41,7 @@ export function Section({ heading, children }) {
         <h2 className="text-[clamp(28px,2.4vw,36px)] leading-[1.1] font-semibold lining-nums">
           {heading}
         </h2>
-        <ol>{children}</ol>
+        <ol className={spacing}>{children}</ol>
       </div>
     </section>
   );
