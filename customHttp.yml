@@ -1,0 +1,7 @@
+# Response headers for AWS Amplify Hosting.
+customHeaders:
+  # The front page photo: cache for an hour instead of the default year.
+  - pattern: '/_next/static/media/daniel*'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=3600'

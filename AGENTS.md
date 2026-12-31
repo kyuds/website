@@ -91,7 +91,8 @@ up, open `/blog` or `/cv` there instead. If `npm` is not found on Daniel's Mac, 
 - `components/page.js` has the shared page frame, sections and rows.
 - The front page photo is served as ready-made AVIF files in `components/photo/`, not through
   `next/image`, whose resizing on request was slow. `daniel.webp` is the original. If it
-  changes, remake every size from it with `sharp` (AVIF, quality 52).
+  changes, remake every size from it with `sharp` (AVIF, quality 52). `customHttp.yml` sets
+  its cache time to an hour.
 - Design rules: only `#171717` and white. Dark is the default for everyone; the toggle on
   the front page switches to light and is remembered. The device setting is ignored.
   Detail comes from line thickness, not extra colours. The front page must never scroll.

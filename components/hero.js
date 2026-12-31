@@ -8,7 +8,7 @@ import photo1080 from "./photo/daniel-1080.avif";
 import photo1260 from "./photo/daniel-1260.avif";
 
 // The sizes are made ahead of time rather than by next/image, whose resizing on
-// request made first visits wait. Imported files are also cached for a year.
+// request made first visits wait. customHttp.yml caches them for an hour.
 // daniel.webp is the original, and the fallback for browsers without AVIF.
 const SRC_SET = [photo480, photo640, photo828, photo1080, photo1260]
   .map(({ src, width }) => `${src} ${width}w`)
