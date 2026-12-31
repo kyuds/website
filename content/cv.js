@@ -11,7 +11,7 @@ export const cv = [
       {
         title: "Berkeley SkyLab",
         detail: "Research Intern. SkyRL, post-training",
-        date: "Aug 2026 – Present",
+        date: "Aug 2026 – Dec 2026",
       },
       {
         title: "Anyscale",
