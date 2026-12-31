@@ -24,11 +24,11 @@ export default function Home() {
       <div className="mx-auto w-[calc(var(--u)*100)]">
         <Hero />
       </div>
-      <div className="mx-auto mt-7 grid w-full gap-4 px-6 md:mt-[calc(var(--u)*4)] md:w-[calc(var(--u)*100)] md:grid-cols-[1fr_calc(var(--u)*43)] md:items-end md:gap-[calc(var(--u)*3)] md:pr-[calc(var(--u)*6)] md:pl-[calc(var(--u)*9)]">
+      <div className="mx-auto mt-7 grid w-full gap-4 px-6 md:mt-[calc(var(--u)*4)] md:w-[calc(var(--u)*100)] md:flex md:items-end md:justify-center md:gap-[calc(var(--u)*9.5)] md:px-0">
         <h1 className="text-[52px] leading-[0.95] font-normal tracking-[-0.03em] whitespace-nowrap italic md:text-[calc(var(--u)*8.4)]">
           Daniel Shin
         </h1>
-        <div>
+        <div className="md:max-w-[calc(var(--u)*43)]">
           <p className="text-[18px] leading-[1.4] text-pretty md:text-[clamp(16px,calc(var(--u)*1.5),21px)]">
             {BIO}
           </p>
