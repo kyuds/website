@@ -4,7 +4,7 @@ export const cv = [
     heading: "Work",
     entries: [
       {
-        title: "Prometheus AI",
+        title: "Prometheus",
         detail: "Member of Technical Staff",
         date: "Jan 2027 – Present",
       },
