@@ -31,15 +31,14 @@ date: 2027-01-15
 The post, in Markdown (GitHub flavoured: tables, task lists, strikethrough).
 ```
 
-**External**: published on another site. The blog lists it with "Written on
-<site>" underneath and links straight to it. Nothing goes below the block.
+**External**: published on another site. The blog lists it like any other
+post and links straight to it. Nothing goes below the block.
 
 ```markdown
 ---
 title: Cache Me If You Can: Tuning Object Stores for AI
 date: 2026-04-30
 url: https://skypilot.ai/blog/cache-tuning
-site: SkyPilot Blog
 ---
 ```
 
@@ -48,7 +47,6 @@ site: SkyPilot Blog
 | `title` | yes | Plain text on one line. Colons are fine, quotes are not needed. |
 | `date` | yes | `YYYY-MM-DD`, the day it was published. Sets the year and order. |
 | `url` | external only | Full `https://` address. |
-| `site` | external only | Name of the blog it is on, shown as "Written on SkyPilot Blog". |
 | `draft` | no | `true` shows it in `npm run dev` only. |
 
 - Given only a link, open the page and copy its real title and publish date. Never guess

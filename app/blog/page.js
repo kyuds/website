@@ -23,11 +23,10 @@ export default function Blog() {
       )}
       {[...years].map(([year, posts]) => (
         <Section key={year} heading={year}>
-          {posts.map(({ slug, title, date, href, site }) => (
+          {posts.map(({ slug, title, date, href }) => (
             <Entry
               key={slug}
               title={title}
-              detail={site && `Written on ${site}`}
               date={formatDate(date, { day: "numeric", month: "short" })}
               dateTime={date}
               href={href}

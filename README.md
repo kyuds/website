@@ -17,15 +17,13 @@ date: 2027-01-15
 Write the post here.
 ```
 
-**Published somewhere else.** Add its `url` and the name of the `site`, and leave out the
-text. The blog links to it and shows "Written on Example Blog".
+**Published somewhere else.** Add its `url` and leave out the text. The blog links to it.
 
 ```markdown
 ---
 title: Hello from another site
 date: 2027-01-15
 url: https://example.com/blog/hello
-site: Example Blog
 ---
 ```
 
