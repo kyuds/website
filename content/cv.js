@@ -42,7 +42,7 @@ export const cv = [
         title: "SkyRL",
         detail: "Contributor",
         date: "Aug 2026 – Dec 2026",
-        href: "https://github.com/NovaSky-AI/SkyRL/commits/main/?author=kyuds",
+        href: "https://github.com/skyrl-project/SkyRL/commits/main/?author=kyuds",
       },
       {
         title: "Ray",
