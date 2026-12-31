@@ -89,6 +89,7 @@ up, open `/blog` or `/cv` there instead. If `npm` is not found on Daniel's Mac, 
 - `lib/posts.js` reads and checks posts. Pages use `getPosts()` (both types) or
   `getLocalPosts()` (posts with a page here) and never read the files themselves.
 - `components/page.js` has the shared page frame, sections and rows.
-- Design rules: only `#171717` and white, swapped by the visitor's light or dark setting,
-  with no toggle. Detail comes from line thickness, not extra colours. The front page must
-  never scroll. Everything must work on phones. Leave `public/favicon.ico` alone.
+- Design rules: only `#171717` and white. Dark is the default for everyone; the toggle on
+  the front page switches to light and is remembered. The device setting is ignored.
+  Detail comes from line thickness, not extra colours. The front page must never scroll.
+  Everything must work on phones. Leave `public/favicon.ico` alone.

@@ -1,24 +1,23 @@
 @import "tailwindcss";
 
-/* Two colours only. The visitor's device decides which way round they go. */
+/* Two colours only. Dark unless the visitor picks light (components/theme-toggle.js). */
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
+  --background: #171717;
+  --foreground: #ffffff;
+  --gutter: 24px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
   --background: #ffffff;
   --foreground: #171717;
-  --gutter: 24px;
 }
 
 @media (min-width: 48rem) {
   :root {
     /* Keeps content in the middle 80% of the screen, and never wider than 1200px. */
     --gutter: max(10vw, (100vw - 1200px) / 2);
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #171717;
-    --foreground: #ffffff;
   }
 }
 

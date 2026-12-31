@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Hero from "@/components/hero";
+import ThemeToggle from "@/components/theme-toggle";
 
-const BIO =
-  "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.";
+const BIO = "I enjoy art, food, gym, and writing.";
 
 const SOCIALS = [
   {
@@ -47,6 +47,7 @@ export default function Home() {
                   </svg>
                 </a>
               ))}
+              <ThemeToggle />
             </div>
           </nav>
         </div>
