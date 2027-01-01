@@ -1,4 +1,4 @@
-import { Entry, Page, Section, Taper } from "@/components/page";
+import { Entry, Page, Section } from "@/components/page";
 import { formatDate, getPosts } from "@/lib/posts";
 
 export const metadata = { title: "Blog" };
@@ -14,12 +14,9 @@ export default function Blog() {
   return (
     <Page title="Blog">
       {years.size === 0 && (
-        <>
-          <Taper />
-          <p className="px-gutter pt-5 text-[clamp(22px,1.75vw,26px)] leading-[1.15] italic">
-            Nothing here yet.
-          </p>
-        </>
+        <p className="px-gutter pt-10 text-[clamp(22px,1.75vw,26px)] leading-[1.15] italic">
+          Nothing here yet.
+        </p>
       )}
       {[...years].map(([year, posts]) => (
         <Section key={year} heading={year}>

@@ -1,9 +1,10 @@
 import Link from "next/link";
 
-// Shared frame for every page except the intro: name on top, big italic title.
+// Shared frame for every page except the intro: name on top, big italic title, and
+// the tapering rule below it.
 export function Page({ title, children }) {
   return (
-    <main className="min-h-dvh pt-6 pb-14">
+    <main className="min-h-dvh pt-6 pb-24">
       <div className="px-gutter">
         <Link href="/" className="text-[22px] leading-[44px] italic">
           Daniel Shin
@@ -12,6 +13,7 @@ export function Page({ title, children }) {
       <h1 className="mt-5 mb-9 px-gutter text-display leading-[0.95] font-normal tracking-[-0.03em] italic">
         {title}
       </h1>
+      <Taper />
       {children}
     </main>
   );
@@ -32,12 +34,16 @@ export function Taper() {
   );
 }
 
-// Rows sit 20px apart; pass a `space-y-*` class as `spacing` to add to that.
+// Every section after the first has a hairline above it, as wide as the text (the whole
+// screen on phones). Rows sit 20px apart; pass a `space-y-*` class as `spacing` to add to that.
 export function Section({ heading, spacing, children }) {
   return (
-    <section className="mb-10">
-      <Taper />
-      <div className="grid gap-x-8 gap-y-2 px-gutter pt-5 md:grid-cols-[minmax(0,1fr)_minmax(0,2.2fr)]">
+    <section className="[section+&]:mt-20">
+      <div
+        aria-hidden="true"
+        className="hidden h-px bg-current md:mx-gutter [section+section>&]:block"
+      />
+      <div className="grid gap-x-8 gap-y-2 px-gutter pt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,2.2fr)]">
         <h2 className="text-[clamp(28px,2.4vw,36px)] leading-[1.1] font-semibold lining-nums">
           {heading}
         </h2>
